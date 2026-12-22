@@ -1,0 +1,3 @@
+sample,R1,R2,control
+A1_Pax3,samples/A1_Pax3_R1.fastq.gz,samples/A1_Pax3_R2.fastq.gz,
+A2_Pax3,samples/A2_Pax3_R1.fastq.gz,samples/A2_Pax3_R2.fastq.gz,
